@@ -1,0 +1,1 @@
+Detalhamento dos testes funcionais que são realizados na aplicação com o Protractor.
