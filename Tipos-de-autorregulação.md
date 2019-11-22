@@ -9,6 +9,7 @@
 * Acompanhar os principais erros cometidos; **feito**
 * Saber o quão em dificuldade o estudante está; **feito**
 * Saber o % de questão que foram realizadas; **feito**
+* Saber o % do planejamento que foi realizado; **feito**
 * Ver resolução de questão; a fazer
 
 # Reflexão
