@@ -1,0 +1,16 @@
+# Planejamento
+
+* Tip sobre a importância do planejamento; **feito**
+* Planejamento de estudo; **feito**
+* Self-instruction para realizar questão de progração; **feito**
+
+# Monitoramento
+
+* Acompanhar os principais erros cometidos; **feito**
+* Saber o quão em dificuldade o estudante está; **feito**
+* Saber o % de questão que foram realizadas; **feito**
+* Ver resolução de questão; a fazer
+
+# Reflexão
+
+* 
