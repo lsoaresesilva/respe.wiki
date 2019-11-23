@@ -2,6 +2,7 @@
 
 * Tip sobre a importância do planejamento; **feito**
 * Planejamento de estudo; **feito**
+* Apresentação sobre o enunciado e tests-cases; **feito**
 * Self-instruction para realizar questão de progração; **feito**
 
 # Monitoramento
