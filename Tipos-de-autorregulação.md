@@ -10,6 +10,7 @@
 * Saber o quão em dificuldade o estudante está; **feito**
 * Saber o % de questão que foram realizadas; **feito**
 * Saber o % do planejamento que foi realizado; **feito**
+* Visualizar a execução de um algoritmo **feito**
 * Ver resolução de questão; a fazer
 
 # Reflexão
