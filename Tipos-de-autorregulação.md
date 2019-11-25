@@ -7,13 +7,14 @@
 
 # Monitoramento
 
+* Ajuda (tip) sobre como realizar o monitoramento: a fazer
 * Acompanhar os principais erros cometidos; **feito**
 * Saber o quão em dificuldade o estudante está; **feito**
 * Saber o % de questão que foram realizadas; **feito**
 * Saber o % do planejamento que foi realizado; **feito**
 * Visualizar a execução de um algoritmo **feito**
-* Ver resolução de questão; a fazer
+* Ver resolução de questão: a fazer
 
 # Reflexão
 
-* 
+* Tip sobre como realizar a reflexão: a fazer;
