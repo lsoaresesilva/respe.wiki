@@ -19,6 +19,7 @@
 * Saber o % do planejamento que foi realizado; **feito**
 * Visualizar a execução de um algoritmo **feito**
 * Ver resolução de questão: a fazer
+* Envio de e-mail com lembretes ao estudante
 
 # Reflexão
 
