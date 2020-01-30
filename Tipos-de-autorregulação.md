@@ -5,6 +5,11 @@
 * #102 Apresentação sobre o enunciado e tests-cases; **feito**
 * Self-instruction para realizar questão de progração; **feito**
 
+## Motivacional
+
+* Apresentar fatos em formatos de tips sobre a importância da programação em múltiplas áreas
+* Questionar ao estudante sobre o seu interesse no conteúdo
+
 # Monitoramento
 
 * Ajuda (tip) sobre como realizar o monitoramento: a fazer
