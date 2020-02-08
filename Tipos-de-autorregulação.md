@@ -1,7 +1,7 @@
 # Planejamento
 
 * Tip sobre a importância do planejamento; **feito**
-* Planejamento de estudo; **feito**
+* Planejamento de estudo; **feito** #28
 * #102 Apresentação sobre o enunciado e tests-cases; **feito**
 * Self-instruction para realizar questão de progração; **feito**
 
