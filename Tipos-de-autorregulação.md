@@ -17,9 +17,10 @@
 * Saber o quão em dificuldade o estudante está; **a fazer**
 * Saber o % de questão que foram realizadas; **feito**
 * Saber o % do planejamento que foi realizado; **feito**
-* Visualizar a execução de um algoritmo **feito**
-* Ver resolução de questão: a fazer
+* Pedir ajuda para responder uma questão: a fazer
 * Envio de e-mail com lembretes ao estudante
+* Perguntas para monitorar o aprendizado:
+* Perguntas para monitorar a autorregulação
 
 # Reflexão
 
