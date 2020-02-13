@@ -25,3 +25,4 @@
 # Reflexão
 
 * Tip sobre como realizar a reflexão: a fazer;
+* Pedir ao estudante para refletir sobre o seu aprendizado
