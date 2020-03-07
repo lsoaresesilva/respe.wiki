@@ -6,6 +6,10 @@ A plataforma 32bits tem por objetivo ajudar estudantes no aprendizado de program
 * Correção automática do algoritmo;
 * Mensagens de erro de programação em português;
 
+# Conhecimento necessário
+
+* Dificuldades com programação: https://www.br-ie.org/pub/index.php/rbie/article/download/3317/4486
+
 # Pilha de tecnologias
 
 * Javascript/Typescript
