@@ -1,1 +1,16 @@
-Welcome to the letscode wiki!
+A plataforma 32bits tem por objetivo ajudar estudantes no aprendizado de programação. As seguintes funcionalidades são oferecidas:
+
+* Questões de marcar X sobre programação;
+* Exercícios de programação;
+* IDE para escrita de códigos de programação;
+* Correção automática do algoritmo;
+* Mensagens de erro de programação em português;
+
+# Pilha de tecnologias
+
+* Javascript/Typescript
+* Angular;
+* PrimeNG;
+* Jasmine e Jarma (testes de software);
+* Firebase (persistência de dados - NoSQL)
+* Github
