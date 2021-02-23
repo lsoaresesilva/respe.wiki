@@ -10,3 +10,6 @@ https://uwsgi-docs.readthedocs.io/en/latest/tutorials/Django_and_nginx.html
 ou
 
 uwsgi --ini /etc/uwsgi/apps-enabled/letscode-backend.ini 
+
+6. Iniciar o chat: node src/app.js # Porta 3001
+7. Iniciar o servidor cscl: node src/app-s.js # Porta 8080
