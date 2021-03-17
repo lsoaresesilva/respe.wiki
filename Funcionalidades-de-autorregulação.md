@@ -13,6 +13,7 @@ Recurso | Estado
 --- | ---
 Self-instruction para realizar uma questão de progração | Feito
 Prior-content activation | A fazer
+Percepção de dificuldade em uma tarefa | A fazer
 
 # Motivacional
 
