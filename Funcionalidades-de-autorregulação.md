@@ -1,14 +1,20 @@
 # Planejamento
 
-* Tip sobre a importância do planejamento; **feito**
+## Estudos
+
 * Planejamento de estudo; **feito** #28
-* #102 Apresentação sobre o enunciado e tests-cases; **feito**
-* Self-instruction para realizar questão de progração; **feito**
+
+## Conteúdo
+
+* Self-instruction para realizar uma questão de progração; **feito**
 
 ## Motivacional
 
-* Apresentar fatos em formatos de tips sobre a importância da programação em múltiplas áreas
-* Questionar ao estudante sobre o seu interesse no conteúdo
+Recurso | Estado
+--- | ---
+Apresentação de mensagens motivacionais quando o estudante está com dificuldades | Feito
+Mostrar tips sobre a importância da programação no dia a dia | A fazer
+
 
 # Monitoramento
 
@@ -21,7 +27,7 @@
 * Envio de e-mail com lembretes ao estudante
 * Perguntas para monitorar o aprendizado:
 * Perguntas para monitorar a autorregulação
-
+* Apresentação sobre o enunciado e tests-cases; **feito** #102 
 # Reflexão
 
 * Tip sobre como realizar a reflexão: a fazer;
