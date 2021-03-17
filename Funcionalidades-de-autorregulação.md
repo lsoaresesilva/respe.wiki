@@ -2,11 +2,17 @@
 
 ## Estudos
 
-* Planejamento de estudo; **feito** #28
+Recurso | Estado
+--- | ---
+Planejamento de estudos (definição de objetivos de aprendizagem) | Feito #28
+Diário | Feito
 
 ## Conteúdo
 
-* Self-instruction para realizar uma questão de progração; **feito**
+Recurso | Estado
+--- | ---
+Self-instruction para realizar uma questão de progração | Feito
+Prior-content activation | A fazer
 
 # Motivacional
 
@@ -22,15 +28,18 @@ Mostrar tips sobre a importância da programação no dia a dia | A fazer
 Recurso | Estado
 --- | ---
 Tips sobre como se monitorar | Feito
-Acompanhar os principais erros cometidos em programação| Feito
+Gráfico com os principais erros cometidos em programação | Feito
+Gráfico com histórico de erros cometidos em programação | Feito
+Análise sobre o principal erro cometido pelo estudante | Feito
+Gráfico com o progresso em um assunto | Feito
 
 ## Atividade
 
 Recurso | Estado
 --- | ---
-Acompanhar os principais erros cometidos em programação| Feito
-Acompanhar o % de questões que foram realizadas em um assunto | Feito
-Acompanhar o % de testscases resolvidos para uma questão | Feito
+Gráfico com os principais erros cometidos em programação| Feito
+Gráfico com o % de testscases resolvidos para uma questão | Feito
+Gráfico indicando quais questões o estudante realizou corretamente ou incorretamente | Feito
 Visualizar os testscases que precisa realizar e o seu progresso | Feito
 Análise sobre o problema que o aluno possui em seu algoritmo | Feito
 Pedir ajuda de outros estudantes para responder uma questão | A fazer
@@ -40,5 +49,6 @@ Envio de e-mail com lembretes ao estudante | A fazer
 
 # Reflexão
 
+* Diário
 * Tip sobre como realizar a reflexão: a fazer;
 * Pedir ao estudante para refletir sobre o seu aprendizado
