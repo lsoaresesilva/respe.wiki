@@ -11,6 +11,8 @@ uwsgi --ini /etc/uwsgi/apps-enabled/letscode-backend.ini
 
 7. Criar o service de execução do chat
 
+Criar o arquivo
+```html
 [Unit]
 Description=CSCL
 
@@ -25,5 +27,8 @@ WorkingDirectory=/home/lsoaresesilva/www/32bits-doutorado-server
 
 [Install]
 WantedBy=multi-user.target
+```
+
+Iniciar: sudo systemctl start app
 
 8. Copiar as chaves SSL
