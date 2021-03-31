@@ -9,5 +9,20 @@ ou
 
 uwsgi --ini /etc/uwsgi/apps-enabled/letscode-backend.ini 
 
-7. Iniciar o chat: node src/app.js # Porta 3001
-8. Iniciar o servidor cscl: node src/app-s.js # Porta 8080
+7. Criar o service de execução do chat
+
+[Unit]
+Description=CSCL
+
+[Service]
+ExecStart=/home/lsoaresesilva/www/32bits-doutorado-server/src/app-s.js
+Restart=always
+User=nobody
+# Note Debian/Ubuntu uses 'nogroup', RHEL/Fedora uses 'nobody'
+Group=nogroup
+Environment=PATH=/usr/bin:/usr/local/bin
+Environment=NODE_ENV=production
+WorkingDirectory=/home/lsoaresesilva/www/32bits-doutorado-server
+
+[Install]
+WantedBy=multi-user.target
