@@ -12,6 +12,7 @@ Diário | Feito
 Recurso | Estado
 --- | ---
 Self-instruction para realizar uma questão de progração | Feito
+Perguntar ao estudante como será o seu planejamento | A fazer
 Prior-content activation | A fazer
 Percepção de dificuldade em uma tarefa | A fazer
 
@@ -43,6 +44,7 @@ Gráfico com o % de testscases resolvidos para uma questão | Feito
 Gráfico indicando quais questões o estudante realizou corretamente ou incorretamente | Feito
 Visualizar os testscases que precisa realizar e o seu progresso | Feito
 Análise sobre o problema que o aluno possui em seu algoritmo | Feito
+Estudante escreverá as dificuldades que tem e como pretende resolvê-las | A fazer
 Pedir ajuda de outros estudantes para responder uma questão | A fazer
 Envio de e-mail com lembretes ao estudante | A fazer
 
