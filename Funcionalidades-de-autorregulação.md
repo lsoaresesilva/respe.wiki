@@ -55,3 +55,5 @@ Envio de e-mail com lembretes ao estudante | A fazer
 * Diário
 * Tip sobre como realizar a reflexão: a fazer;
 * Pedir ao estudante para refletir sobre o seu aprendizado
+* Reflexão durante a atividade (feito)
+* Visualizar o código de outros alunos
