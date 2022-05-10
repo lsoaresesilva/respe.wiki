@@ -31,4 +31,7 @@ WantedBy=multi-user.target
 
 Iniciar: sudo systemctl start app
 
-8. Copiar as chaves SSL
+8. Copiar as chaves SSH
+9. Gerar certificado SSL
+
+https://www.nginx.com/blog/using-free-ssltls-certificates-from-lets-encrypt-with-nginx/
