@@ -9,6 +9,10 @@ ou
 
 uwsgi --ini /etc/uwsgi/apps-enabled/letscode-backend.ini 
 
+ou
+
+./uwsgi --ini /usr/share/uwsgi/conf/default.ini --ini /etc/uwsgi/apps-enabled/letscode-backend.ini --daemonize /var/log/uwsgi/app/letscode-backend.log
+
 7. Criar o service de execução do chat
 
 Criar o arquivo
