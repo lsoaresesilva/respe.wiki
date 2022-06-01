@@ -6,17 +6,13 @@
 6. Gerar o deploy do Angular com o script (deploy.sh)
 7. Gerar os estáticos do Django
 8. Reiniciar o Nginx (se der problema na permissão ver esse link: https://unix.stackexchange.com/questions/218747/nginx-says-open-etc-nginx-conf-d-foo-conf-failed-13-permission-denied)
-9. Iniciar o uwsgi: uwsgi --plugins http,python3 --socket :8001 --module lets.wsgi:application
-
-ou
+9. Criar o arquivo [ini] do uwsgi
+10. Acessar a pasta do uwsgi (~/downloads/uwsgi-2.0.20) e iniciar o uwsgi
 
 uwsgi --ini /etc/uwsgi/apps-enabled/letscode-backend.ini 
 
-ou
 
-./uwsgi --ini /usr/share/uwsgi/conf/default.ini --ini /etc/uwsgi/apps-enabled/letscode-backend.ini --daemonize /var/log/uwsgi/app/letscode-backend.log
-
-7. Criar o service de execução do chat
+11. Criar o service de execução do chat
 
 Criar o arquivo
 ```html
@@ -38,7 +34,7 @@ WantedBy=multi-user.target
 
 Iniciar: sudo systemctl start app
 
-8. Copiar as chaves SSH
-9. Gerar certificado SSL
+12. Copiar as chaves SSH
+13. Gerar certificado SSL
 
 https://www.nginx.com/blog/using-free-ssltls-certificates-from-lets-encrypt-with-nginx/
