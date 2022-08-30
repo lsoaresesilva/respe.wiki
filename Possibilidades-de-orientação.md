@@ -8,5 +8,9 @@ O sistema vai utilizar o código escrito pelo estudante e compará-lo à uma sol
 
 2. Interface de Learning Analytics para dar suporte ao professor
 
+3. Módulo de cadastro de questões pelo próprio professor
+4. Módulo de Workedexamples
+5. Módulo de uso do Turtle
+
 # Referências
 [1] - Approximate matching of hierarchical data using pq-gram
