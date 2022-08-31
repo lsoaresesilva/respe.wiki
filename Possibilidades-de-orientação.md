@@ -13,6 +13,7 @@ O sistema vai utilizar o código escrito pelo estudante e compará-lo à uma sol
 5. Módulo de novos tipos de questões 
 5a. Uso do Turtle
 5b. Uso da biblioteca blockly
+6. Criação dos testes do sistema [#831](https://github.com/lsoaresesilva/32bits/issues/831) 
 
 # Referências
 [1] - Approximate matching of hierarchical data using pq-gram
