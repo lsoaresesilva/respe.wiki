@@ -10,7 +10,9 @@ O sistema vai utilizar o código escrito pelo estudante e compará-lo à uma sol
 
 3. Módulo de cadastro de questões pelo próprio professor
 4. Módulo de Workedexamples
-5. Módulo de uso do Turtle
+5. Módulo de novos tipos de questões 
+5a. Uso do Turtle
+5b. Uso da biblioteca blockly
 
 # Referências
 [1] - Approximate matching of hierarchical data using pq-gram
