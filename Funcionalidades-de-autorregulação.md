@@ -28,6 +28,7 @@ Mostrar tips sobre a importância da programação no dia a dia | A fazer
 Recurso | Estado
 --- | ---
 Tips sobre como se monitorar | Feito
+Fórum para tirar dúvidas com outros alunos | Feito
 Gráfico com os principais erros cometidos em programação++ | Feito
 Gráfico com histórico de erros cometidos em programação++ | Feito
 Análise sobre o principal erro cometido pelo estudante++ | Feito
