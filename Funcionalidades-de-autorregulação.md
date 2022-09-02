@@ -10,7 +10,7 @@ Diário | Feito
 
 Recurso | Estado
 --- | ---
-Self-instruction para realizar uma questão de progração++ | Feito
+Self-instruction para realizar uma questão de progração++ (pode ser adaptado) | Feito
 Prior-content activation | A fazer
 Percepção de dificuldade em uma tarefa | A fazer
 
@@ -29,6 +29,7 @@ Recurso | Estado
 --- | ---
 Tips sobre como se monitorar | Feito
 Fórum para tirar dúvidas com outros alunos | Feito
+Visualização do progresso ao longo das atividades de um assunto em específico | Feito
 Gráfico com os principais erros cometidos em programação++ | Feito
 Gráfico com histórico de erros cometidos em programação++ | Feito
 Análise sobre o principal erro cometido pelo estudante++ | Feito
